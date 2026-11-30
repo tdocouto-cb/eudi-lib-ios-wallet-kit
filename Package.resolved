@@ -25,7 +25,7 @@
       "location" : "https://github.com/tdocouto-cb/eudi-lib-ios-iso18013-data-transfer.git",
       "state" : {
         "branch" : "cleverbase-dev",
-        "revision" : "0b1ab311e7446040af076cf63ea7b4e97dcb4220"
+        "revision" : "ee44a18dad7a4464836074eb7e7edb7f4d8d89e5"
       }
     },
     {
@@ -34,7 +34,7 @@
       "location" : "https://github.com/tdocouto-cb/eudi-lib-ios-iso18013-security.git",
       "state" : {
         "branch" : "cleverbase-dev",
-        "revision" : "3f183ed4ce28a53f1b7a1a142355238064f5775b"
+        "revision" : "ee37450c1ffcb57ddc2f4c561ca6e0ce55dec52f"
       }
     },
     {
