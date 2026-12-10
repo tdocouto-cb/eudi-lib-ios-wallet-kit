@@ -1,5 +1,5 @@
 {
-  "originHash" : "f102d685a9c8efbe5c5f281b2a33b15b9622b13098ee20ba624eddb127c1081f",
+  "originHash" : "a925494c14decb73c703de465d1e0ffe4d04c6b58996a35445729f2225a518c9",
   "pins" : [
     {
       "identity" : "cryptoswift",
@@ -22,19 +22,19 @@
     {
       "identity" : "eudi-lib-ios-iso18013-data-transfer",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/tdocouto-cb/eudi-lib-ios-iso18013-data-transfer.git",
+      "location" : "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-iso18013-data-transfer.git",
       "state" : {
-        "branch" : "cleverbase-dev",
-        "revision" : "5b4ab7f170add3aac6e5e7f40f982daa8d42fdb0"
+        "revision" : "37971f6fcd01d295fea1bc932b46628d665d5a20",
+        "version" : "1.1.0"
       }
     },
     {
       "identity" : "eudi-lib-ios-iso18013-security",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/tdocouto-cb/eudi-lib-ios-iso18013-security.git",
+      "location" : "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-iso18013-security",
       "state" : {
-        "branch" : "cleverbase-dev",
-        "revision" : "c02027cd4a5f6e79ce8e8c6cff81a50703b00f6b"
+        "revision" : "76c195a944736cb6f0c2a782680ced291b7e6f71",
+        "version" : "1.1.0"
       }
     },
     {
